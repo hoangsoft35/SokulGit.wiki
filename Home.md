@@ -1,0 +1,2 @@
+- Create translate
+  - When create a item, need add translate for all languages
